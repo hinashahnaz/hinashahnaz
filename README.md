@@ -5,7 +5,7 @@ That room is my website. Come in and look around, and wake the cat if you like.
 
 What I'm working on
 🌡️ Urban heat and behaviour change, with the Tokyo Metropolitan Government: how can a city adapt to heat by changing behaviour, not infrastructure?
-🔍 FocusLens, with #HalfTheStory: a desktop app that helps students with screen time. I co-led it from defining the problem to a shipped product.
+🔍 Canopy, with #HalfTheStory: a desktop app that helps students with screen time. I co-led it from defining the problem to a shipped product.
 🌉 San Francisco guide: for the Minervans arriving next.
 🎨 NomadiCanvas: the art community I founded, which moves with us from city to city.
 Good to know
